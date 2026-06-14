@@ -33,8 +33,8 @@ async function loadPokemon() {
 
         const japaneseName =
         speciesData.names.find(
-            n => n.language.name === "ja-Hrkt"
-        )?.name || pokemonData.name;
+            n => n.language.name === "ja"
+        )?.name || "정보 없음";
 
         const koreanDescription =
         speciesData.flavor_text_entries.find(
